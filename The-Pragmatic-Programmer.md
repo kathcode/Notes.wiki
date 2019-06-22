@@ -8,3 +8,6 @@ In this page you will find the principal ideas of the book **The Pragmatic Progr
 
 ### Invest Regularly in Your Knowledge Portfolio
 > Make learning a habit.
+
+### Critically Analyze What You Read and Hear
+> Don't be swayed by vendors, media hype, or dogma. Analyze information in terms of you and your project.
