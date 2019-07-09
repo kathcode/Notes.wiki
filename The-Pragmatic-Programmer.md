@@ -10,12 +10,14 @@ In this page you will find the principal ideas of the book **The Pragmatic Progr
 > Make learning a habit.
 
 ### Critically Analyze What You Read and Hear
-> Don't be swayed by vendors, media hype, or dogma. Analyze information in terms of you and your project.
+> Don't be swayed by vendors, media hype, or dogma. Analyze information in terms of you and your– project.
 
 ### It's Both What You Say and theWay You Say It
 
 > There's no point in having great ideas if you don't communicate them effectively.
+____
+# Chapter 1
 
-## Capter 1
+
 
 
