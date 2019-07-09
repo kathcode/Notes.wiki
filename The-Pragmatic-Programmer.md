@@ -17,6 +17,7 @@ In this page you will find the principal ideas of the book **The Pragmatic Progr
 > There's no point in having great ideas if you don't communicate them effectively.
 ____
 # Chapter 1
+[Chapter 1](https://github.com/kathcode/Books/wiki/Chapter-1)
 
 
 
