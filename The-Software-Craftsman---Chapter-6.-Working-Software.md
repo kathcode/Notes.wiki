@@ -1,1 +1,0 @@
-[The Software Craftsman - Chapter 6. Working Software](https://github.com/kathcode/Books/wiki/Chapter-6.-Working-Software)
