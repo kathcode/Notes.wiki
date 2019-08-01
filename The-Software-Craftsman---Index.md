@@ -1,1 +1,1 @@
-[Chapter 6. Working Software](https://github.com/kathcode/Books/wiki/Chapter-6.-Working-Software)
+[Chapter 6. Working Software](https://github.com/kathcode/Books/wiki/%5BThe-Software-Craftsman%5D-Chapter-6)
