@@ -14,3 +14,10 @@
 The working software all the applications legacy, without testing cases, an applications that is very confused and take more time to add a new feature.
 
 With the news methodologies the software development is losing quality by doing things faster.
+
+### LOOKING AFTER OUR GARDEN
+> Code is organic, not mechanical. Like a garden, code needs constant maintenance.
+
+> The garden will always look great but if we neglect it, even for a short period of time, it will require much more effort to make it look good again.
+
+> The longer we neglect it, the harder we will need to work to bring it to a state we can enjoy again.
