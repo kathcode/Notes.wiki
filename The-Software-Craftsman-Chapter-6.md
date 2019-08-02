@@ -27,3 +27,8 @@ With the news methodologies the software development is losing quality by doing 
 > When starting a new project, everything is great. Testers are happy because everything they need to test is new, they don’t need to worry about regression tests. Managers can see new features delivered at a fast rate. However, the team is composed of average developers, selected by matching a set of keywords against their CVs. Is structured and treated like a production line. **As time goes by, things become messier**, bugs start to appear (some with no apparent explanation), and features start taking longer and longer to be developed and tested.
 
 > Over time, as more bad code is added to the application, another feature, roughly the same size X, will take much longer to be implemented than it used to take at the beginning of the project.
+
+### Hostage of Your Own Software
+> When the code base gets into the situation where changes or additional features take too long to be implemented and developers are scared to touch the existing code, action must be taken immediately.
+
+> In order to increase business agility and have a good return on investment, keeping code quality high is paramount.
