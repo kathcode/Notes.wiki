@@ -67,3 +67,11 @@ With the news methodologies the software development is losing quality by doing 
 > From a product owner’s perspective, as long as the software works, it doesn’t really matter what developers do to make it work.
 
 > What is easy or clear for one developer may not be so easy or clear for other developers on the team, and as the system grows, everyone will pay the price of these small selfish decisions.
+
+#### Using Time Wisely
+
+> We can always quantify how much time we are spending in repetitive tasks and show our clients how much it is costing them. Before implementing any new feature or task, we should spend some time preparing the system to accept the changes in a nice way, so we can just slide a new feature in, with no friction.
+
+### LEGACY CODE (Código heredado)
+> Working on green-field projects is great, mainly with an experienced and disciplined team using TDD from day one. Progress is made quickly and naturally. However, if we are working with code written by people who are long gone, with no tests and with no documentation, we go mental. We notice we are going crazy by the number of WTFs we say during the day. 
+> The difference between projects in different companies is normally just the size of the mess they are in.
