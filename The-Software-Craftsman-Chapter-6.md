@@ -65,3 +65,5 @@ With the news methodologies the software development is losing quality by doing 
 >  I have seen many developers creating a “unit test” task card. The reason was that they wanted to assign formal time to it. No, we should never do that. Ever. First, because unit tests are how we go about writing our code and not a separate task. We cannot say that a coding task is done if it is not tested.
 
 > From a product owner’s perspective, as long as the software works, it doesn’t really matter what developers do to make it work.
+
+> What is easy or clear for one developer may not be so easy or clear for other developers on the team, and as the system grows, everyone will pay the price of these small selfish decisions.
