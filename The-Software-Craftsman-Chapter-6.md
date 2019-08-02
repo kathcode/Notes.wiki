@@ -76,3 +76,9 @@ With the news methodologies the software development is losing quality by doing 
 > The difference between projects in different companies is normally just the size of the mess they are in.
 
 #### A Change in Attitude
+
+> Moaning, complaining, and cursing won’t make my life easier or better. If we want things to be better, we need to do something about it.
+
+> When looking at legacy code, instead of moaning and getting frustrated, we should try to understand it and make it better.
+
+> if we just focus on small parts of it, one at a time, and start improving them (writing tests, extracting methods and classes, renaming variables, etc.), gradually things become much easier and enjoyable.
