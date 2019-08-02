@@ -34,3 +34,11 @@ With the news methodologies the software development is losing quality by doing 
 > In order to increase business agility and have a good return on investment, keeping code quality high is paramount.
 
 > Sometimes developers expose the problem to project managers, but the request to have some time to refactor the code is often ignored by managers for various reasons, including their lack of understanding of the impacts of bad code, and the developers’ inability to explain it. It is worth noting that when developers get to a point where they need to ask for some formal time to do refactoring, this means that for one reason or another, they neglected the code at some point in the past.
+
+### Hire Craftsmen, Not Average Developers
+
+> With the amount of literature, tools, techniques, methodologies, and the infinite amount of information available on the web, it is just unacceptable to have a team of developers that can let the code rot.
+
+> Having an empowered team of craftsmen can be the difference between success and failure of any software project.
+
+> Our industry is finally learning that quality code may not guarantee the success of a project, but it can definitely be the main cause of its failure.
