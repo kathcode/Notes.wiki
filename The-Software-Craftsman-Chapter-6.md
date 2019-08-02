@@ -83,4 +83,8 @@ With the news methodologies the software development is losing quality by doing 
 
 > if we just focus on small parts of it, one at a time, and start improving them (writing tests, extracting methods and classes, renaming variables, etc.), gradually things become much easier and enjoyable.
 
-> Another interesting thing about legacy code is that it forces us to think in a different way
+> Another interesting thing about legacy code is that it forces us to think in a different way.
+
+> We have two options here. We can either see all the challenges of working with legacy code as a pain in the neck or we can see them as very interesting problems to solve. I personally prefer the latter. 
+
+> It is easy to say that a piece of code is badly written. It is easy to complain or even laugh. **But the question is: are you good enough to make it better?**
