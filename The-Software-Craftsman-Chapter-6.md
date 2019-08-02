@@ -6,7 +6,6 @@
 
 ### WORKING SOFTWARE IS NOT ENOUGH
 > In the Agile Manifesto, we have working software over comprehensive documentation. There are also two principles that mention working software:
-
 > * Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
 > * Working software is the primary measure of progress.
 > This is absolutely great and we all agree with these principles. The problem here is that over the years, the idea of working software moved away from high-quality working software, and many Agile projects are producing code that is way below the standards expected from a real Agile project.
