@@ -21,3 +21,9 @@ With the news methodologies the software development is losing quality by doing 
 > The garden will always look great but if we neglect it, even for a short period of time, it will require much more effort to make it look good again.
 
 > The longer we neglect it, the harder we will need to work to bring it to a state we can enjoy again.
+
+### THE INVISIBLE THREAT
+
+> When starting a new project, everything is great. Testers are happy because everything they need to test is new, they don’t need to worry about regression tests. Managers can see new features delivered at a fast rate. However, the team is composed of average developers, selected by matching a set of keywords against their CVs. Is structured and treated like a production line. **As time goes by, things become messier**, bugs start to appear (some with no apparent explanation), and features start taking longer and longer to be developed and tested.
+
+> Over time, as more bad code is added to the application, another feature, roughly the same size X, will take much longer to be implemented than it used to take at the beginning of the project.
