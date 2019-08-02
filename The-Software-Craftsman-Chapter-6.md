@@ -52,3 +52,7 @@ With the news methodologies the software development is losing quality by doing 
 > We don’t write bad code on purpose but we are constantly trying to find ways to justify it.
 
 > We always think we are under pressure. However, even then, we think we always have to rush to deliver the tasks we committed to. We think we never have the time to do things right.
+
+> We feel that meeting a promised deadline with a potentially buggy solution is better than being honest and transparent, and delivering a stable solution a few days later.
+
+#### We Don’t Have Time but Apparently Someone Else Does
