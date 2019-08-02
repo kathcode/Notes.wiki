@@ -56,3 +56,9 @@ With the news methodologies the software development is losing quality by doing 
 > We feel that meeting a promised deadline with a potentially buggy solution is better than being honest and transparent, and delivering a stable solution a few days later.
 
 #### We Don’t Have Time but Apparently Someone Else Does
+
+> Every bug found is an indication of something that we haven’t done properly. Some bugs are related to bad requirements, but even then we should have done something about that;
+
+> Is important to have debugging skills, we should be unpleasantly surprised whenever we need to resort to that, and when it occurs, we need to immediately address it, writing tests and refactoring our code so we never need to do that again.
+
+#### The Unit Test Task Card
