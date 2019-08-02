@@ -62,3 +62,6 @@ With the news methodologies the software development is losing quality by doing 
 > Is important to have debugging skills, we should be unpleasantly surprised whenever we need to resort to that, and when it occurs, we need to immediately address it, writing tests and refactoring our code so we never need to do that again.
 
 #### The Unit Test Task Card
+>  I have seen many developers creating a “unit test” task card. The reason was that they wanted to assign formal time to it. No, we should never do that. Ever. First, because unit tests are how we go about writing our code and not a separate task. We cannot say that a coding task is done if it is not tested.
+
+> From a product owner’s perspective, as long as the software works, it doesn’t really matter what developers do to make it work.
