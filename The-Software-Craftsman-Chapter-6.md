@@ -50,3 +50,5 @@ With the news methodologies the software development is losing quality by doing 
 
 #### We Want to Do the Right Thing
 > We don’t write bad code on purpose but we are constantly trying to find ways to justify it.
+
+> We always think we are under pressure. However, even then, we think we always have to rush to deliver the tasks we committed to. We think we never have the time to do things right.
