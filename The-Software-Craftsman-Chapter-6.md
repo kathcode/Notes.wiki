@@ -82,3 +82,5 @@ With the news methodologies the software development is losing quality by doing 
 > When looking at legacy code, instead of moaning and getting frustrated, we should try to understand it and make it better.
 
 > if we just focus on small parts of it, one at a time, and start improving them (writing tests, extracting methods and classes, renaming variables, etc.), gradually things become much easier and enjoyable.
+
+> Another interesting thing about legacy code is that it forces us to think in a different way
