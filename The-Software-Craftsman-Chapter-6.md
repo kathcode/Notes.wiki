@@ -88,3 +88,7 @@ With the news methodologies the software development is losing quality by doing 
 > We have two options here. We can either see all the challenges of working with legacy code as a pain in the neck or we can see them as very interesting problems to solve. I personally prefer the latter. 
 
 > It is easy to say that a piece of code is badly written. It is easy to complain or even laugh. **But the question is: are you good enough to make it better?**
+
+#### Personal and Client Satisfaction
+
+> At the end of the day, it does not matter if we are working on a green- or brown-field project. It’s our attitude toward our job that will make it more or less enjoyable.
