@@ -75,3 +75,5 @@ With the news methodologies the software development is losing quality by doing 
 ### LEGACY CODE (Código heredado)
 > Working on green-field projects is great, mainly with an experienced and disciplined team using TDD from day one. Progress is made quickly and naturally. However, if we are working with code written by people who are long gone, with no tests and with no documentation, we go mental. We notice we are going crazy by the number of WTFs we say during the day. 
 > The difference between projects in different companies is normally just the size of the mess they are in.
+
+#### A Change in Attitude
