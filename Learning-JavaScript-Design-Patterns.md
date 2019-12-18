@@ -10,3 +10,4 @@ Content
 * Patterns are proven solutions: Patterns can be easily reused using techniques that reflect the experience.
 * Patterns can be easily reused: A pattern usually reflects an out of the box solution that can be adapted to our own needs.
 * Patterns can be expressive: When we look at a pattern there’s generally a set structure and vocabulary to the solution presented
+
