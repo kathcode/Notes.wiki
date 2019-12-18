@@ -4,4 +4,4 @@ Content:
 
 [2. The Software Craftsman](https://github.com/kathcode/Books/wiki/The-Software-Craftsman---Index)
 
-[3. Learning JavaScript Design Patterns](https://github.com/kathcode/Books/wiki/)
+[3. Learning JavaScript Design Patterns](https://github.com/kathcode/Notes/wiki/Learning-JavaScript-Design-Patterns)
