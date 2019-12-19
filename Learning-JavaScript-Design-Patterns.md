@@ -1,5 +1,5 @@
 Content
-1. What is a pattern?
+1. [What is a pattern?](https://github.com/kathcode/Notes/wiki/Learning-JavaScript-Design-Patterns#what-is-a-pattern)
 
 
 # What is a pattern?
