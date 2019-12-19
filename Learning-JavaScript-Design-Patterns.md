@@ -11,3 +11,5 @@ Content
 * Patterns can be easily reused: A pattern usually reflects an out of the box solution that can be adapted to our own needs.
 * Patterns can be expressive: When we look at a pattern there’s generally a set structure and vocabulary to the solution presented
 
+_Note: "Patterns are not an exact solution. It’s important that we remember the role of a pattern is merely to provide us with a solution scheme. Patterns don’t solve all design problems nor do they replace good software designers, however, they do support them."_
+
