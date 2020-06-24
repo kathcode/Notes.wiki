@@ -7,4 +7,4 @@
 3. [Learning JavaScript Design Patterns](https://github.com/kathcode/Notes/wiki/Learning-JavaScript-Design-Patterns)
 
 # Concepts
-1. [Javascript]()
+1. [Javascript](https://github.com/kathcode/Notes/wiki/Javascript-concepts)
