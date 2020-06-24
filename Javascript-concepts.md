@@ -1,6 +1,6 @@
 # Closure
 
-It allow you to use the functions declared in the parent scope.
+It allow you to have access to the scope of the parent.
 
 Example:
 ```javascript
