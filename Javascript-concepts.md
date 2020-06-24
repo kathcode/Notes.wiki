@@ -6,7 +6,7 @@ Example:
 ```javascript
 function makeFunc() {
   var name = 'Mozilla';
-  function displayName() {
+  function displayName() { // The closure
     alert(name);
   }
   return displayName;
