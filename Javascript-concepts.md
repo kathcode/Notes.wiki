@@ -1,6 +1,6 @@
 # Closure
 
-It allow you to have access to the scope of the parent.
+Los Closure usan el _lexical scope_, es decir que nos permite acceder desde una función interna al scope de otras funciones externas.
 
 Example:
 ```javascript
