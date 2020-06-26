@@ -2,7 +2,7 @@
 
 Los Closure usan el _lexical scope_, es decir que nos permite acceder desde una función interna al scope de otras funciones externas.
 
-Example:
+Ejemplo 1:
 ```javascript
 function makeFunc() {
   var name = 'Mozilla';
@@ -15,3 +15,4 @@ function makeFunc() {
 var myFunc = makeFunc();
 myFunc();
 ```
+En esta bloque de codigo, podemos ver que la funcion _displayName_ usa una variable del scope de la función externa _makeFunc_.
