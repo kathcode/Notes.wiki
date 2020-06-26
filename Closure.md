@@ -1,5 +1,7 @@
 Un closure es un combinación de una función más el entorno lexico dentro del cual se declaró esta función. _(function + lexical scope)_.
+
 Los Closure usan el _lexical scope_ de otra función externa, es decir que nos permite acceder desde una función interna al scope de otras funciones externas.
+
 Toda función en Javascript forma un closure.
 
 Ejemplo 1:
