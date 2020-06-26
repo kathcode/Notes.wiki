@@ -1,4 +1,4 @@
-Los Closure usan el _lexical scope_ de otra función externa, es decir que nos permite acceder desde una función interna al scope de otras funciones externas.
+Los Closure usan el _lexical scope_ de otra función externa, es decir que nos permite acceder desde una función interna al scope de otras funciones externas. Toda función en Javascript forma un closure.
 
 Ejemplo 1:
 ```javascript
@@ -12,6 +12,11 @@ function makeFunc() {
 var myFunc = makeFunc();
 myFunc();
 ```
+
+Ejemplo 2:
+```javascript
+```
+
 En esta bloque de codigo, podemos ver que la funcion `displayName()` usa una variable del scope de la función externa `makeFunc()`. Note que la función `displayName()` no tiene variables propias, sino que usa las variables creadas por otra función.
 
 **Lexical scoping:**
