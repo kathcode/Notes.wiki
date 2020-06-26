@@ -15,6 +15,6 @@ function makeFunc() {
 var myFunc = makeFunc();
 myFunc();
 ```
-En esta bloque de codigo, podemos ver que la funcion `_displayName()_` usa una variable del scope de la función externa `_makeFunc()_`. Note que la función `_displayName()_` no tiene variables propias, sino que usa las variables creadas por otra función.
+En esta bloque de codigo, podemos ver que la funcion `displayName()` usa una variable del scope de la función externa `makeFunc()`. Note que la función `displayName()` no tiene variables propias, sino que usa las variables creadas por otra función.
 
 **Lexical scoping:**
