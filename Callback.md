@@ -1,6 +1,6 @@
 **Definición:**
 
-Se le llama callback a una función B pasada como parámetro a la función A. La función B se invoca en la función A para realizar cierta tarea.
+Se le llama callback a una función B pasada como parámetro a la función A. La función A se encargará de ejecutar a la función B, cuando sea necesario, para realizar una tarea específica en un tiempo específico.
 
 **A:** enviarMiSaludo() - Higher-order function
 
