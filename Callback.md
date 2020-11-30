@@ -10,7 +10,7 @@ Ejemplo 1:
 ```Javascript
 // Callback
 function saludar(saludo) {
-  console.log(saludo);
+  console.log(saludo + ' :)');
 }
 
 // Higher-order function
@@ -36,3 +36,4 @@ ______________________________
 
 Docs: 
 * https://www.freecodecamp.org/news/what-is-a-callback-function-in-javascript/
+* https://developer.mozilla.org/en-US/docs/Glossary/Callback_function
