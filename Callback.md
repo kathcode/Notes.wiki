@@ -28,7 +28,7 @@ enviarMiSaludo(saludar);
 
 ```Javascript
 function enviarMiSaludo(function () {
-  const saludo = 'Hola, soy Catalina :)';
+  const saludo = 'Hola, soy Catalina';
   callback(saludo)
 })
 ```
