@@ -9,14 +9,14 @@ Se le llama callback a una función B pasada como parámetro a la función A. La
 Ejemplo 1:
 ```Javascript
 // Callback
-function saludar(nombre) {
-  console.log('Hola, soy ' + nombre + ', este es un callback');
+function saludar(saludo) {
+  console.log(saludo);
 }
 
 // Higher-order function
 function enviarMiSaludo(callback) {
-  const miNombre = 'Catalina';
-  callback(miNombre)
+  const saludo = 'Hola, soy Catalina :)';
+  callback(saludo)
 }
 
 enviarMiSaludo(saludar);
