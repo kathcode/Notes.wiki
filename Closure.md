@@ -17,10 +17,6 @@ var myFunc = makeFunc();
 myFunc();
 ```
 
-Ejemplo 2:
-```javascript
-```
-
 En esta bloque de codigo, podemos ver que la funcion `displayName()` usa una variable del scope de la función externa `makeFunc()`. Note que la función `displayName()` no tiene variables propias, sino que usa las variables creadas por otra función.
 
 **Lexical scoping:**
