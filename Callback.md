@@ -1,6 +1,6 @@
 **Definición:**
 
-Se le llama callback a una función B pasada como parámetro a la función A. La función B se invoca en la función A.
+Se le llama callback a una función B pasada como parámetro a la función A. La función B se invoca en la función A para realizar cierta tarea.
 
 _A: enviarMiSaludo()_ | _B: saludar()_
 
@@ -17,3 +17,5 @@ function enviarMiSaludo(callback) {
 
 enviarMiSaludo(saludar);
 ```
+
+Los callback también son usados para ejecutar una función luego de un proceso asincrono. Tomemos como ejemplo el callback en las promesas, cuando usamos _.then()_, este recibe una función callback _.then(callback)_ la cual se ejecuta luego de que el proceso asincrono esta terminado.
