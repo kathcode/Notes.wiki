@@ -15,7 +15,7 @@ function saludar(saludo) {
 
 // Higher-order function
 function enviarMiSaludo(callback) {
-  const saludo = 'Hola, soy Catalina :)';
+  const saludo = 'Hola, soy Catalina';
   callback(saludo)
 }
 
