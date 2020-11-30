@@ -2,8 +2,7 @@
 
 Se le llama callback a una función B pasada como parámetro a la función A. La función B se invoca en la función A.
 
-_A: enviarMiSaludo_
-_B: saludar_
+_A: enviarMiSaludo()_ | _B: saludar()_
 
 Ejemplo 1:
 ```Javascript
