@@ -2,16 +2,18 @@
 
 Se le llama callback a una función B pasada como parámetro a la función A. La función B se invoca en la función A para realizar cierta tarea.
 
-_A: enviarMiSaludo() ___ higher-order function_
+**A:** enviarMiSaludo() - Higher-order function
 
-_B: saludar() ___ callback _
+**B:** saludar() - Callback
 
 Ejemplo 1:
 ```Javascript
+// Callback
 function saludar(nombre) {
   console.log('Hola, soy ' + nombre + ', este es un callback');
 }
 
+// Higher-order function
 function enviarMiSaludo(callback) {
   const miNombre = 'Catalina';
   callback(miNombre)
