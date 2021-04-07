@@ -19,7 +19,7 @@ myFunc();
 
 En esta bloque de codigo, podemos ver que la funcion `displayName()` usa una variable del scope de la función externa `makeFunc()`. Note que la función `displayName()` no tiene variables propias, sino que usa las variables creadas por otra función.
 
-Cada que se retorna `displayName()` se retorna junto con su **Lexical scoping:**, a esto le podemos llamar como el backpack.
+Cada que se retorna `displayName()` se retorna junto con su **Lexical scoping**, a esto le podemos llamar como el backpack y a también recuerda el dato que tenía anteriormente.
 
 **Lexical scoping:**
 Se refiere al alcance (scope) de variables o bloques de código al que tienes acceso.
