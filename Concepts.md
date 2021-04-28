@@ -1,4 +1,3 @@
-* [The pragmatic programmer](https://github.com/kathcode/Books/wiki/The-Pragmatic-Programmer).
 * [HTML](https://github.com/kathcode/Books/wiki/interviewquestions/html)
 * [CSS](https://github.com/kathcode/Books/wiki/interviewquestions/css)
 * [Javascript](https://github.com/kathcode/Books/wiki/interviewquestions/javascript)
