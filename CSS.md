@@ -3,7 +3,7 @@ Contenido:
 * [Selectores](https://github.com/kathcode/Notes/wiki/CSS#selectores)
 * [Box sizing](https://github.com/kathcode/Notes/wiki/CSS#box-sizing)
 * [CSS Metodologias](https://github.com/kathcode/Notes/wiki/CSS#css-methodologies)
-* [Accesibilidad]https://github.com/kathcode/Notes/wiki/CSS#html-sem%C3%A1ntico--accesibilidad)
+* [Accesibilidad](https://github.com/kathcode/Notes/wiki/CSS#html-sem%C3%A1ntico--accesibilidad)
 
 # SELECTORES
 
