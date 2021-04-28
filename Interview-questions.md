@@ -1,6 +1,10 @@
-HTML
-CSS
-Javascript
-Functional programming
-Design patterns
-Unit testing
+* [The pragmatic programmer](https://github.com/kathcode/Books/wiki/The-Pragmatic-Programmer).
+* [HTML](https://github.com/kathcode/Books/wiki/interviewquestions/html)
+* [CSS](https://github.com/kathcode/Books/wiki/interviewquestions/css)
+* [Javascript](https://github.com/kathcode/Books/wiki/interviewquestions/javascript)
+* [Functional programming](https://github.com/kathcode/Books/wiki/interviewquestions/functional-programming)
+* [Design patterns](https://github.com/kathcode/Books/wiki/interviewquestions/design-patters)
+* [Unit testing](https://github.com/kathcode/Books/wiki/interviewquestions/unit-testing)
+* [Angular](https://github.com/kathcode/Books/wiki/interviewquestions/unit-testing)
+* [React](https://github.com/kathcode/Books/wiki/interviewquestions/unit-testing)
+* [Typescript](https://github.com/kathcode/Books/wiki/interviewquestions/unit-testing)
