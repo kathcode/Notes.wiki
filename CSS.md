@@ -1,7 +1,7 @@
 CSS
 
 Content:
-(Selectors)[https://github.com/kathcode/Notes/blob/master/InterviewQuestions.md#selectores]
+[Selectors](https://github.com/kathcode/Notes/wiki/CSS#selectores)
 
 # SELECTORES
 
