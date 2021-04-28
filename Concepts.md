@@ -1,5 +1,5 @@
 * [HTML](https://github.com/kathcode/Books/wiki/interviewquestions/html)
-* [CSS](https://github.com/kathcode/Books/wiki/interviewquestions/css)
+* [CSS](https://github.com/kathcode/Notes/wiki/CSS)
 * [Javascript](https://github.com/kathcode/Books/wiki/interviewquestions/javascript)
 * [Functional programming](https://github.com/kathcode/Books/wiki/interviewquestions/functional-programming)
 * [Design patterns](https://github.com/kathcode/Books/wiki/interviewquestions/design-patters)
